@@ -9,7 +9,8 @@
 */
 const SEASONS = {
   "2": { label: "Season 2", sheetId: "1TU7oxekoErJuN9eIZFujQTNRbCMAqBky-p-3WysGTpk",
-         tabs: { settings: "S2_Settings", players: "S2_Players", matches: "S2_Matches" }, status: "upcoming", poster: "poster-s2.jpg", showPrize: false,
+         tabs: { settings: "S2_Settings", players: "S2_Players", matches: "S2_Matches", groups: "S2_Group" },
+         qualifyPerGroup: 2, status: "upcoming", poster: "poster-s2.jpg", showPrize: false,
          defaults: { eventDate: "December 1 onwards", venue: "Aero 3rd Year Classroom", fee: 10, timeControl: "10 minutes per player",
                      prizeNote: "The collected registration amount goes to the Winner and Runner-Up." } },
   "1": { label: "Season 1", sheetId: "1TU7oxekoErJuN9eIZFujQTNRbCMAqBky-p-3WysGTpk", status: "completed", poster: "",
