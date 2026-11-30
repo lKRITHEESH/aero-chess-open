@@ -3,7 +3,7 @@
 <title>Aero Chess Open</title>
 <meta name="description" content="Aero Chess Open: players, matches and live standings for 3rd Year Aerospace Engineering.">
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=3"></head><body>
+<link rel="stylesheet" href="style.css?v=4"></head><body>
 <nav class="nav"><div class="wrap nav-in"><a class="brand" href="#home">♞ AERO CHESS OPEN</a>
  <div class="links"><a href="#players">Players</a><a href="#matches">Matches</a><a href="#standings">Standings</a><a id="navPrize" href="#prize">Prize Pool</a><a id="seasonLink" href="#">Season 1</a><a id="hub" href="#">All Games</a></div></div></nav>
 <header class="hero" id="home"><div class="wrap hero-in">
@@ -17,13 +17,14 @@
   <div class="card"><small>PLAYERS</small><b id="playerCount">–</b></div><div class="card" id="prizeCard"><small>PRIZE POOL</small><b id="prizePool">₹–</b></div>
   <div class="card"><small>FORMAT</small><b class="s">Rapid · 10 min</b></div><div class="card"><small>TOURNAMENT</small><b class="s" id="eventDate">–</b></div></section>
  <div class="note" id="note" hidden></div>
- <section class="sec" id="players"><div class="head"><h2><small>THE FIELD</small>Players</h2><input id="playerSearch" type="search" placeholder="Search player…"></div><div id="playersGrid" class="pgrid"></div></section>
+ <section class="sec" id="players"><div class="head"><h2><small>THE FIELD</small>Players</h2><input id="playerSearch" type="search" placeholder="Search player…"></div><div id="playersGrid"></div></section>
  <section class="sec" id="matches"><div class="head"><h2><small>WHO PLAYS WHOM</small>Matches</h2><select id="roundFilter"><option value="all">All rounds</option></select></div><div id="matchesList" class="mlist"></div></section>
  <section class="sec" id="standings"><div class="head"><h2><small>CURRENT TABLE</small>Standings</h2><span class="live">● Live data</span></div>
-  <div class="tw"><table><thead><tr><th>#</th><th>Player</th><th>Played</th><th>W</th><th>D</th><th>L</th><th>Pts</th></tr></thead><tbody id="standingsBody"></tbody></table></div></section>
+  <p class="legend" id="legend" hidden></p><div id="standingsWrap"></div></section>
+ <section class="sec" id="knockout" hidden><div class="head"><h2><small>THE BRACKET</small>Knockouts</h2></div><div id="koList" class="mlist"></div></section>
  <section class="sec" id="prize"><div class="pcard"><div><small>THE POT</small><h2>Prize Pool</h2><div class="big" id="prizeBig">₹–</div><p id="prizeNote"></p></div>
   <div class="prows"><div><span>Registered</span><b id="registeredCount">–</b></div><div><span>Fee / player</span><b id="feeText">₹10</b></div><div><span>Collected</span><b id="collectedCount">–</b></div><div><span>Prize distribution</span><b>Winner + Runner-Up</b></div></div></div></section>
  <section class="sec info"><div class="card"><h3>📍 Venue</h3><p id="venue"></p></div><div class="card"><h3>⏱ Time Control</h3><p id="tc"></p></div><div class="card"><h3>🚫 Fair Play</h3><p>No engines. No excuses. Just chess.</p></div></section>
  <div class="upd" id="updatedAt">Loading…</div></main>
 <footer><div class="wrap fin"><div><b>AERO CHESS OPEN</b><br>ORGANIZED BY AERO GAMES ORGANISATION</div><a id="hub2" href="#">♞ More games &amp; tournaments</a></div></footer>
-<script src="config.js"></script><script src="app.js?v=3"></script></body></html>
+<script src="config.js"></script><script src="app.js?v=4"></script></body></html>
